@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umagri · Settings</title><link rel="stylesheet" href="/ui.css">
+<script type="module" src="/src/settings.ts"></script></head>
+<body class="settings-page"><main class="settings-wrap">
+<a class="settings-back" href="index.html">← Back to Umagri</a>
+<div class="preferences">
+<nav aria-label="Settings"><h1>Settings</h1>
+<a href="#account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 8 0 0 1 16 0"/></svg><span>Manage account</span></a>
+<a href="#security"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><span>Security</span></a>
+<a href="#appearance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg><span>Appearance</span></a>
+</nav><div class="settings-card"><section id="account"><h2>Manage account</h2><h3>Profile information</h3>
+
+<form id="profile-form"><label>First name<input name="first" maxlength="50" required autocomplete="given-name"></label>
+<label>Last name<input name="last" maxlength="50" required autocomplete="family-name"></label>
+<label class="profile-wide">Email<input id="account-email" type="email" readonly></label>
+<div class="profile-wide"><h3>Farmer profile</h3><p>Optional. These details appear when people select your name on a shared report or comment. Your email stays private.</p></div>
+<label>Years of farming experience<input name="years" type="number" min="0" max="100" step="1" placeholder="e.g. 12" disabled></label>
+<label>Specialization<input name="specialization" maxlength="80" placeholder="e.g. Rice farming" disabled></label>
+<label>Region<select name="region" disabled><option value="">Not specified</option></select></label>
+<button aria-live="polite">Save profile</button><p role="status" id="profile-status"></p></form>
+<div id="my-reputation"></div>
+</section>
+<section id="security" hidden><h2>Security</h2>
+<a href="login.html?change=1">Change password <span aria-hidden="true">›</span></a>
+<div class="account-row"><div><h3>Account deletion</h3><p>Review what will be removed before you decide.</p></div>
+<button id="delete-account" disabled>Delete account</button></div></section>
+<section id="appearance" hidden><h2>Appearance</h2><fieldset><legend>Choose a theme</legend>
+<label><input type="radio" name="theme" value="light"> Light</label>
+<label><input type="radio" name="theme" value="dark"> Dark</label></fieldset></section>
+</div></div></main>
+<dialog id="delete-review" aria-labelledby="review-heading">
+<h2 id="review-heading">Before you delete your account</h2>
+<p>You’ll lose access to Umagri with this account. This action is permanent.</p>
+<ul><li>Your reports, uploaded photos and videos, comments, likes and saved Uma chats will be deleted.</li>
+<li>Deleting your posts also removes other people’s comments on them.</li>
+<li>Save anything you want to keep first. Files may be removed even if deletion is interrupted.</li></ul>
+<form id="confirm-deletion">
+<label>Type <strong>DELETE</strong> to confirm<input required pattern="DELETE" autocomplete="off" spellcheck="false"></label>
+<p role="alert" id="delete-status"></p>
+<div><button type="button" autofocus>Cancel</button><button class="danger" disabled>Delete permanently</button></div>
+</form></dialog></body></html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Umagri · Farming community</title>
+  <link rel="stylesheet" href="/ui.css">
+  <script type="module" src="/src/app.ts"></script>
+</head>
+<body class="index">
+<div id="home" class="page">
+<!--navigation-->
+  <section data-part="hero" id="hero" class="flex flex-col items-start overflow-clip lg:pb-[34px] lg:pt-[48px] lg:px-[96px] relative shrink-0 w-full max-lg:pb-[23px] max-lg:pt-[27px] max-lg:px-[20px]">
+    <div data-part="hero-columns" class="flex lg:gap-[56px] lg:items-center overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[20px] max-lg:items-start">
+      <div data-part="hero-copy" class="flex lg:flex-[1_0_0] flex-col lg:gap-[20px] items-start lg:min-w-px overflow-clip relative max-lg:gap-[13px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="farmer-community-label" class="bg-[#eaf1e1] flex gap-[7px] items-center overflow-clip px-[11px] py-[7px] relative rounded-[40px] shrink-0">
+          <div data-part="sprout-icon" class="relative shrink-0 size-[15px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/15755ba5148bb7a1.svg">
+          </div>
+          <p class="font-bold leading-[16px] relative shrink-0 text-[#25563d] text-[11px] tracking-[0.06em] whitespace-nowrap">BUILT FOR FILIPINO FARMERS</p>
+        </div>
+        <h1 class="font-bold leading-[0] min-w-full relative shrink-0 text-[#17382b] lg:text-[60px] tracking-[-0.035em] w-[min-content] max-lg:text-[40px]"><span class="block lg:leading-[64px] max-lg:leading-[43px]">Better Farming</span><span class="block lg:leading-[64px] max-lg:leading-[43px]">Starts with <span class="text-[#3c704c] lg:block">Shared <span class="max-lg:block">Knowledge</span></span></span></h1>
+        <p class="font-normal lg:leading-[25px] min-w-full relative shrink-0 text-[#52655b] lg:text-[17px] w-[min-content] max-lg:leading-[22px] max-lg:text-[15px]">Find farmers who’ve faced the same crop or livestock problems. Learn what they tried, what worked, and what you might do next.</p>
+        <a data-part="explore-community-cases" href="#community">
+          Explore Community Cases
+          <img alt="" width="21" height="21" src="assets/ad948e3d1e27374d.svg">
+        </a>
+      </div>
+      <div data-part="photo-hero" class="flex lg:flex-[1_0_0] flex-col lg:h-[430px] items-start justify-end lg:min-w-px overflow-clip lg:p-[20px] relative rounded-[22px] max-lg:h-[244px] max-lg:p-[12px] max-lg:shrink-0 max-lg:w-full">
+        <img alt="Photo / hero" class="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[22px] size-full" src="assets/6bec25a2679e8aae.png">
+        <div data-part="photo-caption" class="bg-white flex gap-[8px] items-center overflow-clip px-[12px] py-[8px] relative rounded-[50px] shrink-0">
+          <div data-part="pin-icon" class="relative shrink-0 size-[14px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/e77d9566cf72f6a7.svg">
+          </div>
+          <p class="font-semibold leading-[17px] relative shrink-0 text-[#17382b] text-[12px] whitespace-nowrap">Banaue, Ifugao</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-part="recent-community-cases" id="cases" class="bg-[#f0f4ea] flex flex-col gap-[22px] items-start overflow-clip lg:px-[96px] lg:py-[52px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[30px]">
+    <div data-part="section-heading" class="flex lg:gap-[16px] lg:items-end overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[6px] max-lg:items-start">
+      <div data-part="heading-copy" class="flex lg:flex-[1_0_0] flex-col gap-[5px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[16px] relative shrink-0 text-[#25563d] text-[11px] tracking-[0.1em] whitespace-nowrap">01 / FIELD REPORTS</p>
+        <h2 class="font-bold lg:leading-[41px] min-w-full relative shrink-0 text-[#17382b] lg:text-[37px] tracking-[-0.035em] w-[min-content] max-lg:leading-[34px] max-lg:text-[30px]">Popular farm cases</h2>
+        <p class="font-normal leading-[22px] min-w-full relative shrink-0 text-[#52655b] text-[15px] w-[min-content]">The three shared reports with the most likes and comments.</p>
+      </div>
+      <button data-part="view-all-cases" type="button" class="flex gap-[7px] items-center overflow-clip py-[9px] relative shrink-0">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[#25563d] text-[14px] whitespace-nowrap">Community feed</p>
+        <div data-part="arrow-icon" class="relative shrink-0 size-[18px]">
+          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/c8e84375c11e9d53.svg">
+        </div>
+      </button>
+    </div>
+    <p id="cases-status" role="status">Loading shared reports…</p>
+    <div data-part="cases-grid" id="popular-cases"></div>
+    <template id="case-template">
+      <a class="popular-case">
+        <div class="case-media"></div>
+        <div class="case-body">
+          <div class="case-badges"><span></span><span></span></div>
+          <h3></h3>
+          <p><img src="assets/3980e132277566ed.svg" width="15" height="15" alt=""><span class="case-region"></span></p>
+          <p><img src="assets/3741f08313bd15d6.svg" width="16" height="16" alt=""><span class="case-stats"></span></p>
+        </div>
+      </a>
+    </template>
+  </section>
+  <section data-part="community-solutions" id="solutions" class="flex flex-col gap-[22px] items-start overflow-clip lg:px-[96px] lg:py-[57px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[32px]">
+    <div data-part="section-heading" class="flex lg:gap-[16px] lg:items-end overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[6px] max-lg:items-start">
+      <div data-part="heading-copy" class="flex lg:flex-[1_0_0] flex-col gap-[5px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[16px] relative shrink-0 text-[#25563d] text-[11px] tracking-[0.1em] whitespace-nowrap">02 / RESOLVED REPORTS</p>
+        <h2 class="font-bold lg:leading-[41px] min-w-full relative shrink-0 text-[#17382b] lg:text-[37px] tracking-[-0.035em] w-[min-content] max-lg:leading-[34px] max-lg:text-[30px]">Farmer-Verified Solutions</h2>
+        <p class="font-normal leading-[22px] min-w-full relative shrink-0 text-[#52655b] text-[15px] w-[min-content]">Answers accepted by the farmers who posted the reports, ranked by helpful votes.</p>
+      </div>
+      <a data-part="browse-solutions" href="solutions.html" class="flex gap-[7px] items-center overflow-clip py-[9px] relative shrink-0">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[#25563d] text-[14px] whitespace-nowrap">Browse solutions</p>
+        <div data-part="arrow-icon" class="relative shrink-0 size-[18px]">
+          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/c8e84375c11e9d53.svg">
+        </div>
+      </a>
+    </div>
+    <div data-part="ranked-solution-list" class="flex flex-col gap-[10px] items-start overflow-clip relative shrink-0 w-full">
+      Loading solutions…
+    </div>
+  </section>
+  <section data-part="agricultural-insights" id="insights" class="bg-[#eff4e9] flex flex-col gap-[23px] items-start overflow-clip lg:px-[96px] lg:py-[52px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[32px]">
+    <div data-part="section-heading" class="flex lg:gap-[16px] lg:items-end overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[6px] max-lg:items-start">
+      <div data-part="heading-copy" class="flex lg:flex-[1_0_0] flex-col gap-[5px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[16px] relative shrink-0 text-[#25563d] text-[11px] tracking-[0.1em] whitespace-nowrap">03 / COMMUNITY DATA</p>
+        <h2 class="font-bold lg:leading-[41px] min-w-full relative shrink-0 text-[#17382b] lg:text-[37px] tracking-[-0.035em] w-[min-content] max-lg:leading-[34px] max-lg:text-[30px]">Agricultural insights</h2>
+        <p class="font-normal leading-[22px] min-w-full relative shrink-0 text-[#52655b] text-[15px] w-[min-content]">See what’s being reported across farming communities in the Philippines.</p>
+      </div>
+      <button data-part="view-insights" type="button" class="flex gap-[7px] items-center overflow-clip py-[9px] relative shrink-0">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[#25563d] text-[14px] whitespace-nowrap">View insights</p>
+        <div data-part="arrow-icon" class="relative shrink-0 size-[18px]">
+          <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/c8e84375c11e9d53.svg">
+        </div>
+      </button>
+    </div>
+    <div data-part="insights-grid" class="flex lg:gap-[18px] items-start overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[12px]">
+      <div data-part="common-problems-chart" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[267px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[26px] relative shrink-0 text-[#17382b] text-[18px] whitespace-nowrap">Common problems</p>
+        <p class="chart-note" id="topic-note"></p>
+        <div id="topics" class="w-full"></div>
+      </div>
+      <div data-part="regional-reports-map" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[267px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[26px] min-w-full relative shrink-0 text-[#17382b] text-[18px] w-[min-content]">Reports by island group</p>
+        <p class="chart-note" id="island-note"></p>
+        <div data-part="map-and-regional-key" class="flex gap-[12px] items-center overflow-clip relative shrink-0 w-full">
+          <div data-part="philippine-island-groups-schematic" class="h-[126px] relative shrink-0 w-[116px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/2e2d47badea562ca.svg">
+          </div>
+          <div data-part="regional-key" class="flex flex-[1_0_0] flex-col gap-[10px] items-start min-w-px overflow-clip relative">
+          </div>
+        </div>
+      </div>
+      <div data-part="emerging-trend" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[267px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="trend-mark" class="bg-[#eaf1e1] flex flex-col items-start overflow-clip p-[8px] relative rounded-[9px] shrink-0">
+          <div data-part="up-icon" class="relative shrink-0 size-[22px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/6cddc471ffdd04f4.svg">
+          </div>
+        </div>
+        <p class="font-bold leading-[26px] relative shrink-0 text-[#17382b] text-[18px] whitespace-nowrap">Trending Farm Issues</p>
+        <p class="chart-note" id="trend-note">Checking recent reports…</p>
+        <button data-part="explore-trends" disabled>Explore related cases</button>
+      </div>
+    </div>
+  </section>
+  <section data-part="how-it-works" id="about" class="flex flex-col gap-[22px] items-start overflow-clip lg:px-[96px] lg:py-[57px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[33px]">
+    <div data-part="section-heading" class="flex lg:items-end overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:items-start">
+      <div data-part="heading-copy" class="flex lg:flex-[1_0_0] flex-col gap-[5px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[16px] relative shrink-0 text-[#25563d] text-[11px] tracking-[0.1em] whitespace-nowrap">04 / FROM FIELD TO FEEDBACK</p>
+        <h2 class="font-bold lg:leading-[41px] min-w-full relative shrink-0 text-[#17382b] lg:text-[37px] tracking-[-0.035em] w-[min-content] max-lg:leading-[34px] max-lg:text-[30px]">How it works</h2>
+        <p class="font-normal leading-[22px] min-w-full relative shrink-0 text-[#52655b] text-[15px] w-[min-content]">Share what you’re seeing, learn from others, and report what happened next.</p>
+      </div>
+    </div>
+    <div data-part="steps-grid" class="flex lg:gap-[15px] items-start overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[9px]">
+      <div data-part="step-01" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[170px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="step-marker" class="flex items-center justify-between overflow-clip relative shrink-0 w-full">
+          <div data-part="step-icon" class="bg-[#eaf1e1] flex flex-col items-start overflow-clip p-[8px] relative rounded-[9px] shrink-0">
+            <div data-part="camera-icon" class="relative shrink-0 size-[22px]">
+              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/5c8ef809748e30e9.svg">
+            </div>
+          </div>
+          <p class="font-bold leading-[19px] relative shrink-0 text-[#25563d] text-[13px] whitespace-nowrap">01</p>
+        </div>
+        <p class="font-bold leading-[25px] relative shrink-0 text-[#17382b] text-[17px] w-full">Report a problem</p>
+        <p class="font-normal leading-[19px] relative shrink-0 text-[#52655b] text-[13px] w-full">Describe what you’re seeing. Add a photo and location if you can.</p>
+      </div>
+      <div data-part="step-02" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[170px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="step-marker" class="flex items-center justify-between overflow-clip relative shrink-0 w-full">
+          <div data-part="step-icon" class="bg-[#eaf1e1] flex flex-col items-start overflow-clip p-[8px] relative rounded-[9px] shrink-0">
+            <div data-part="search-icon" class="relative shrink-0 size-[22px]">
+              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/96d36ec1a4968bec.svg">
+            </div>
+          </div>
+          <p class="font-bold leading-[19px] relative shrink-0 text-[#25563d] text-[13px] whitespace-nowrap">02</p>
+        </div>
+        <p class="font-bold leading-[25px] relative shrink-0 text-[#17382b] text-[17px] w-full">Find similar cases</p>
+        <p class="font-normal leading-[19px] relative shrink-0 text-[#52655b] text-[13px] w-full">UMAGRI compares your description and photos with earlier reports.</p>
+      </div>
+      <div data-part="step-03" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[170px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="step-marker" class="flex items-center justify-between overflow-clip relative shrink-0 w-full">
+          <div data-part="step-icon" class="bg-[#eaf1e1] flex flex-col items-start overflow-clip p-[8px] relative rounded-[9px] shrink-0">
+            <div data-part="msg-icon" class="relative shrink-0 size-[22px]">
+              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/caf7a664d4b85d6f.svg">
+            </div>
+          </div>
+          <p class="font-bold leading-[19px] relative shrink-0 text-[#25563d] text-[13px] whitespace-nowrap">03</p>
+        </div>
+        <p class="font-bold leading-[25px] relative shrink-0 text-[#17382b] text-[17px] w-full">Learn from farmers</p>
+        <p class="font-normal leading-[19px] relative shrink-0 text-[#52655b] text-[13px] w-full">Compare what others tried and read their evidence and follow-ups.</p>
+      </div>
+      <div data-part="step-04" class="bg-white border border-[#dce5d7] flex lg:flex-[1_0_0] flex-col gap-[13px] lg:h-[170px] items-start lg:min-w-px overflow-clip p-[19px] relative rounded-[15px] max-lg:shrink-0 max-lg:w-full">
+        <div data-part="step-marker" class="flex items-center justify-between overflow-clip relative shrink-0 w-full">
+          <div data-part="step-icon" class="bg-[#eaf1e1] flex flex-col items-start overflow-clip p-[8px] relative rounded-[9px] shrink-0">
+            <div data-part="check-icon" class="relative shrink-0 size-[22px]">
+              <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/b7bc90106c71e089.svg">
+            </div>
+          </div>
+          <p class="font-bold leading-[19px] relative shrink-0 text-[#25563d] text-[13px] whitespace-nowrap">04</p>
+        </div>
+        <p class="font-bold leading-[25px] relative shrink-0 text-[#17382b] text-[17px] w-full">Share what happened</p>
+        <p class="font-normal leading-[19px] relative shrink-0 text-[#52655b] text-[13px] w-full">Tell the community what changed, even if the approach didn’t help.</p>
+      </div>
+    </div>
+  </section>
+  <footer data-part="footer" id="footer" class="bg-[#17392a] flex flex-col gap-[24px] items-start overflow-clip lg:px-[96px] lg:py-[41px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[26px]">
+    <div data-part="footer-columns" class="flex lg:gap-[30px] items-start overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[18px]">
+      <div data-part="footer-identity" class="flex lg:flex-[1_0_0] flex-col gap-[9px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <div data-part="footer-wordmark" class="flex gap-[8px] items-center overflow-clip relative shrink-0">
+          <div data-part="sprout-icon" class="relative shrink-0 size-[25px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/80891dadabe16c55.svg">
+          </div>
+          <p class="font-bold leading-[29px] relative shrink-0 text-[20px] text-white whitespace-nowrap">UMAGRI</p>
+        </div>
+        <p class="font-normal leading-[20px] min-w-full relative shrink-0 text-[#d0e0d1] text-[14px] w-[min-content]">A place for Filipino farmers to share what works in the field and learn from one another.</p>
+      </div>
+      <div data-part="explore" class="flex flex-[1_0_0] flex-col gap-[7px] items-start min-w-px overflow-clip relative max-lg:hidden">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[14px] text-white whitespace-nowrap">Explore</p>
+        <a href="#home" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Home</a>
+        <a href="#cases" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Explore Cases</a>
+        <a href="#community" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Community</a>
+        <a href="#insights" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Agricultural Insights</a>
+      </div>
+      <div data-part="platform" class="flex flex-[1_0_0] flex-col gap-[7px] items-start min-w-px overflow-clip relative max-lg:hidden">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[14px] text-white whitespace-nowrap">Platform</p>
+        <a href="#about" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">About UMAGRI</a>
+        <p class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Privacy Policy</p>
+        <p class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Terms of Use</p>
+      </div>
+      <div data-part="footer-links-row" class="flex gap-[15px] items-start overflow-clip relative shrink-0 w-full lg:hidden">
+        <div data-part="explore" class="flex flex-[1_0_0] flex-col gap-[7px] items-start min-w-px overflow-clip relative">
+          <p class="font-bold leading-[20px] relative shrink-0 text-[14px] text-white whitespace-nowrap">Explore</p>
+          <a href="#home" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Home</a>
+          <a href="#cases" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Explore Cases</a>
+          <a href="#community" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Community</a>
+          <a href="#insights" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Agricultural Insights</a>
+        </div>
+        <div data-part="platform" class="flex flex-[1_0_0] flex-col gap-[7px] items-start min-w-px overflow-clip relative">
+          <p class="font-bold leading-[20px] relative shrink-0 text-[14px] text-white whitespace-nowrap">Platform</p>
+          <a href="#about" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">About UMAGRI</a>
+          <p class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Privacy Policy</p>
+          <p class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Terms of Use</p>
+        </div>
+      </div>
+      <div data-part="get-in-touch" class="flex lg:flex-[1_0_0] flex-col gap-[7px] items-start lg:min-w-px overflow-clip relative max-lg:shrink-0 max-lg:w-full">
+        <p class="font-bold leading-[20px] relative shrink-0 text-[14px] text-white whitespace-nowrap">Get in touch</p>
+        <a href="mailto:hello@umagri.ph" class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">hello@umagri.ph</a>
+        <p class="font-normal leading-[19px] min-w-full relative shrink-0 text-[#d0e0d1] text-[13px] w-[min-content]">Philippines</p>
+      </div>
+    </div>
+    <div data-part="agricultural-guidance-notice" class="bg-[#254936] flex flex-col items-start overflow-clip px-[16px] py-[13px] relative rounded-[10px] shrink-0 w-full">
+      <p class="font-normal leading-[17px] relative shrink-0 text-[#e4efe1] text-[12px] w-full">Community experiences are for general guidance, not diagnosis or professional advice. Contact a local agriculture officer or veterinarian for urgent or serious concerns.</p>
+    </div>
+    <div class="w-full text-[13px] leading-[20px] text-[#bcd2c0]">
+      <p class="font-bold text-white">&copy; 2026 UMAGRI. All rights reserved.</p>
+      <p class="mt-2"><span>Developed by</span> <strong class="text-white" translate="no">Dionce T. Bohol III</strong></p>
+      <a href="https://github.com/DionceBohol" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-white" translate="no">GitHub</a>
+    </div>
+  </footer>
+</div>
+<!--dialogs-->
+</body>
+</html>

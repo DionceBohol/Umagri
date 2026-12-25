@@ -1,0 +1,69 @@
+  <header data-part="navigation" id="navigation" class="bg-white border border-[#dce5d7] flex flex-col items-start overflow-clip lg:px-[96px] lg:py-[16px] relative shrink-0 w-full max-lg:px-[20px] max-lg:py-[11px]">
+    <div data-part="navigation-row" class="flex items-center justify-between overflow-clip relative shrink-0 w-full">
+      <a data-part="umagri-wordmark" href="index.html" class="flex gap-[10px] items-center overflow-clip relative shrink-0">
+        <div data-part="brand-mark" class="bg-[#25563d] flex flex-col items-start overflow-clip p-[7px] relative rounded-[9px] shrink-0">
+          <div data-part="sprout-icon" class="relative shrink-0 size-[23px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/09e369f32158d373.svg">
+          </div>
+        </div>
+        <p class="font-bold leading-[30px] relative shrink-0 text-[#17382b] text-[21px] tracking-[0.01em] whitespace-nowrap">UMAGRI</p>
+      </a>
+      <div data-part="desktop-links" class="flex gap-[25px] items-center leading-[20px] overflow-clip relative shrink-0 text-[14px] whitespace-nowrap max-lg:hidden">
+        <a href="index.html#home" class="font-medium relative shrink-0 text-[#25563d]">Home</a>
+        <a href="timeline.html?view=mine" class="font-medium relative shrink-0 text-[#52655b]">My timeline</a>
+        <a href="#community" class="font-medium relative shrink-0 text-[#52655b]">Community</a>
+        <a href="index.html#insights" class="font-medium relative shrink-0 text-[#52655b]">Insights</a>
+        <a href="index.html#about" class="font-medium relative shrink-0 text-[#52655b]">About</a>
+      </div>
+      <div data-part="account-actions" class="flex lg:gap-[20px] items-center overflow-clip relative shrink-0 max-lg:cursor-pointer max-lg:gap-[8px]">
+        <button data-part="language-selector" type="button" class="flex gap-[5px] items-center overflow-clip relative shrink-0 max-lg:hidden">
+          <div data-part="globe-icon" class="relative shrink-0 size-[18px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/5e03e2d82d0142fd.svg">
+          </div>
+          <p class="font-semibold leading-[19px] relative shrink-0 text-[#17382b] text-[13px] whitespace-nowrap">EN</p>
+          <div data-part="down-icon" class="relative shrink-0 size-[12px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/031f3f6b2f5db943.svg">
+          </div>
+        </button>
+        <button id="profile-button" popovertarget="profile-panel" hidden>
+          <span class="avatar" aria-hidden="true"></span>
+          <span class="greeting"></span>
+          <img src="assets/031f3f6b2f5db943.svg" width="12" height="12" alt="">
+        </button>
+        <div id="profile-panel" popover>
+          <button id="settings-link">Settings</button>
+          <button id="log-out">Log out</button>
+        </div>
+        <a href="login.html" class="block cursor-pointer font-semibold leading-[0] relative shrink-0 text-[#17382b] text-[14px] whitespace-nowrap max-lg:hidden">
+          <span class="leading-[20px]">Login</span>
+        </a>
+        <a data-part="get-started" href="signup.html" class="bg-[#25563d] lg:cursor-pointer flex items-center overflow-clip lg:px-[17px] lg:py-[13px] relative rounded-[9px] shrink-0 max-lg:px-[11px] max-lg:py-[12px]">
+          <span class="font-semibold leading-[20px] relative shrink-0 text-[14px] text-left text-white whitespace-nowrap">Get Started</span>
+        </a>
+        <button data-part="open-menu" aria-label="Open menu" class="bg-white border border-[#dce5d7] flex items-center justify-center overflow-clip relative rounded-[9px] shrink-0 size-[44px] lg:hidden">
+          <div data-part="menu-icon" class="relative shrink-0 size-[22px]">
+            <img alt="" class="absolute block inset-0 max-w-none size-full" src="assets/2d0260ec5a44f4c9.svg">
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+  <section data-part="smart-search" id="search" class="flex flex-col items-start overflow-clip lg:pb-[61px] lg:px-[96px] relative shrink-0 w-full max-lg:pb-[34px] max-lg:px-[20px]">
+    <div data-part="search-card" class="bg-white border border-[#dce5d7] flex flex-col gap-[13px] items-start overflow-clip lg:px-[28px] lg:py-[24px] relative rounded-[18px] shadow-[0px_5px_14px_0px_#1738290f] shrink-0 w-full max-lg:px-[14px] max-lg:py-[15px]">
+      <div data-part="search-heading" class="flex gap-[11px] items-center overflow-clip relative shrink-0">
+        <p class="font-bold leading-[30px] relative shrink-0 text-[#17382b] text-[21px] whitespace-nowrap">Find similar cases</p>
+      </div>
+      <form data-part="search-controls" class="flex lg:gap-[9px] lg:items-center overflow-clip relative shrink-0 w-full max-lg:flex-col max-lg:gap-[8px] max-lg:items-start">
+        <div data-part="search-input" class="bg-[#f8f9f3] border border-[#dce5d7] flex lg:flex-[1_0_0] gap-[10px] items-center lg:min-w-px overflow-clip px-[14px] py-[13px] relative rounded-[9px] max-lg:shrink-0 max-lg:w-full">
+          <button type="submit" aria-label="Search cases" title="Search cases" data-part="submit-search">
+            <img alt="" width="20" height="20" src="assets/264246235f814e37.svg">
+          </button>
+          <input type="search" maxlength="180" aria-label="Search" placeholder="Search in English or Bisaya" enterkeyhint="search" class="min-w-0 flex-1">
+        </div>
+        <button type="button" data-part="report-a-problem" id="compose">
+          <span aria-hidden="true">+</span> Report a Problem
+        </button>
+      </form>
+    </div>
+  </section>
+

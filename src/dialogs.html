@@ -1,0 +1,24 @@
+<dialog></dialog>
+<button id="ask-uma" aria-haspopup="dialog" aria-controls="uma">
+  <img src="/assets/09e369f32158d373.svg" alt=""> Ask Uma
+</button>
+<dialog id="uma" aria-labelledby="uma-title">
+  <header>
+    <img src="/assets/09e369f32158d373.svg" alt="">
+    <h2 id="uma-title">Uma</h2>
+    <button id="uma-close" aria-label="Close Uma">×</button>
+  </header>
+  <nav aria-label="Chat controls">
+    <button id="uma-new">New chat</button>
+    <button id="uma-history">Saved chats</button>
+    <button id="uma-save" disabled>Save chat</button>
+  </nav>
+  <section id="uma-log" role="log" aria-label="Conversation"></section>
+  <section id="uma-list" hidden aria-label="Saved conversations"></section>
+  <p id="uma-status" role="status"></p>
+  <form autocomplete="off">
+    <textarea rows="2" aria-label="Message Uma" maxlength="1500" placeholder="Ask about your farm…" required></textarea>
+    <button aria-label="Send message">↑</button>
+  </form>
+  <footer>Closing clears unsaved messages. Google processes chats and matching shared cases and may use them to improve Gemini. Avoid private details. Check important advice.</footer>
+</dialog>

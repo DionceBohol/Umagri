@@ -1,0 +1,492 @@
+Home|Simula|Sinugdan
+My timeline|Mga ulat ko|Akong mga taho
+Community|Komunidad|Komunidad
+Insights|Pagsusuri|Pagtuki
+About|Tungkol|Bahin
+About UMAGRI|Tungkol sa UMAGRI|Bahin sa UMAGRI
+Login|Mag-log in|Log in
+Get Started|Magsimula|Pagsugod
+Language|Wika|Pinulongan
+Open menu|Buksan ang menu|Ablihi ang menu
+Search cases|Maghanap ng kaso|Pangita og kaso
+Search|Hanapin|Pangita
+Search in English or Bisaya|Maghanap sa Ingles o Bisaya|Pangita sa Ingles o Bisaya
+Find similar cases|Maghanap ng katulad na kaso|Pangita og susamang kaso
+Report a problem|Mag-ulat ng problema|Itaho ang problema
+BUILT FOR FILIPINO FARMERS|PARA SA MAGSASAKANG PILIPINO|ALANG SA PILIPINONG MAG-UUMA
+Better Farming|Mas maayos na pagsasaka|Mas maayong pagpanguma
+Starts with|ay nagsisimula sa|magsugod sa
+Shared|pagbabahagi ng|pagpaambit sa
+Knowledge|kaalaman|kahibalo
+Find farmers who’ve faced the same crop or livestock problems. Learn what they tried, what worked, and what you might do next.|Hanapin ang mga magsasakang nakaranas din ng problema sa pananim o alaga. Alamin ang sinubukan nila, ang nakatulong, at ang susunod mong hakbang.|Pangitaa ang mga mag-uuma nga nakasinati sa samang problema sa tanom o hayop. Hibaloi unsay ilang gisulayan, unsay epektibo, ug unsay mahimo nimo sunod.
+Explore Community Cases|Tingnan ang mga kaso|Tan-awa ang mga kaso
+01 / FIELD REPORTS|01 / MGA ULAT SA BUKID|01 / MGA TAHO SA UMA
+Popular farm cases|Mga sikat na kaso sa bukid|Mga sikat nga kaso sa uma
+The three shared reports with the most likes and comments.|Ang tatlong ulat na may pinakamaraming like at komento.|Ang tulo ka taho nga labing daghan og like ug komento.
+Community feed|Mga ulat ng komunidad|Mga taho sa komunidad
+Loading shared reports…|Kinukuha ang mga ulat…|Gikuha ang mga taho…
+02 / RESOLVED REPORTS|02 / MGA NALUTAS NA KASO|02 / MGA NASULBAD NGA KASO
+Farmer-Verified Solutions|Mga solusyong tinanggap ng magsasaka|Mga solusyong gidawat sa mag-uuma
+Answers accepted by the farmers who posted the reports, ranked by helpful votes.|Mga sagot na tinanggap ng nag-ulat, ayon sa dami ng boto bilang nakatulong.|Mga tubag nga gidawat sa nagtaho, gisunod sa gidaghanon sa botong nakatabang.
+Browse solutions|Lahat ng solusyon|Tanang solusyon
+Loading solutions…|Kinukuha ang mga solusyon…|Gikuha ang mga solusyon…
+03 / COMMUNITY DATA|03 / DATOS NG KOMUNIDAD|03 / DATOS SA KOMUNIDAD
+Agricultural insights|Pagsusuri sa pagsasaka|Pagtuki sa pagpanguma
+See what’s being reported across farming communities in the Philippines.|Tingnan ang mga ulat ng mga magsasaka sa Pilipinas.|Tan-awa ang mga taho sa mga mag-uuma sa Pilipinas.
+View insights|Tingnan ang pagsusuri|Tan-awa ang pagtuki
+Common problems|Karaniwang problema|Kasagarang problema
+Reports by island group|Ulat ayon sa pangkat ng mga isla|Taho matag pundok sa isla
+Trending Farm Issues|Dumaraming suliranin sa bukid|Nagkadaghang problema sa uma
+Checking recent reports…|Sinusuri ang mga bagong ulat…|Gisusi ang bag-ong mga taho…
+Explore related cases|Mga kaugnay na kaso|Susamang mga kaso
+04 / FROM FIELD TO FEEDBACK|04 / MULA BUKID HANGGANG TUGON|04 / GIKAN SA UMA HANGTOD SA TUBAG
+How it works|Paano ito gumagana|Giunsa kini paggamit
+Share what you’re seeing, learn from others, and report what happened next.|Ibahagi ang nakikita mo, matuto sa iba at iulat ang sumunod na nangyari.|Ipaambit ang imong nakita, pagkat-on sa uban ug itaho ang sunod nga nahitabo.
+Describe what you’re seeing. Add a photo and location if you can.|Ilarawan ang nakita mo. Maglagay ng larawan at lokasyon kung maaari.|Ihulagway ang imong nakita. Pagdugang og litrato ug lokasyon kon mahimo.
+UMAGRI compares your description and photos with earlier reports.|Inihahambing ng UMAGRI ang paglalarawan at mga larawan sa mga naunang ulat.|Itandi sa UMAGRI ang imong paghulagway ug mga litrato sa naunang mga taho.
+Learn from farmers|Matuto sa mga magsasaka|Pagkat-on sa mga mag-uuma
+Compare what others tried and read their evidence and follow-ups.|Ihambing ang sinubukan ng iba at basahin ang kanilang patunay at mga susunod na ulat.|Itandi ang gisulayan sa uban ug basaha ang ilang ebidensya ug mga sunod nga taho.
+Share what happened|Ibahagi ang nangyari|Ipaambit ang nahitabo
+Tell the community what changed, even if the approach didn’t help.|Ibahagi ang nagbago kahit hindi nakatulong ang pamamaraan.|Isulti ang nausab bisan wala makatabang ang pamaagi.
+A place for Filipino farmers to share what works in the field and learn from one another.|Dito nagbabahagi ng karanasan at natututo sa isa’t isa ang mga magsasakang Pilipino.|Dinhi makapaambit sa ilang kasinatian ug makakat-on sa usag usa ang mga Pilipinong mag-uuma.
+Explore|Tuklasin|Susihon
+Explore Cases|Tingnan ang mga kaso|Tan-awa ang mga kaso
+Platform|Plataporma|Plataporma
+Privacy Policy|Patakaran sa Pagkapribado|Patakaran sa Pagkapribado
+Terms of Use|Mga Tuntunin sa Paggamit|Mga Kondisyon sa Paggamit
+Get in touch|Makipag-ugnayan|Kontaka kami
+Philippines|Pilipinas|Pilipinas
+Community experiences are for general guidance, not diagnosis or professional advice. Contact a local agriculture officer or veterinarian for urgent or serious concerns.|Gabay lamang ang mga karanasan ng komunidad. Hindi ito pagsusuri o payo ng propesyonal. Para sa malubha o agarang problema, lumapit sa opisyal ng agrikultura o beterinaryo.|Giya lamang ang mga kasinatian sa komunidad. Dili kini dayagnosis o propesyonal nga tambag. Alang sa dinalian o grabeng problema, kontaka ang opisyal sa agrikultura o beterinaryo.
+© 2026 UMAGRI. All rights reserved.|© 2026 UMAGRI. Nakalaan ang lahat ng karapatan.|© 2026 UMAGRI. Tanang katungod gigahin.
+Developed by|Binuo ni|Gihimo ni
+Timelines|Mga talaan|Mga talaan
+Region|Rehiyon|Rehiyon
+Reports|Mga ulat|Mga taho
+← Back to Umagri|← Bumalik sa Umagri|← Balik sa Umagri
+Settings|Mga setting|Mga setting
+Manage account|Pamahalaan ang account|Dumala sa account
+Security|Seguridad|Seguridad
+Appearance|Hitsura|Panagway
+Profile information|Impormasyon sa profile|Impormasyon sa profile
+First name|Pangalan|Ngalan
+Last name|Apelyido|Apelyido
+Farmer profile|Profile ng magsasaka|Profile sa mag-uuma
+Optional. These details appear when people select your name on a shared report or comment. Your email stays private.|Opsyonal. Makikita ito kapag pinili ang pangalan mo sa ulat o komento. Pribado ang email mo.|Opsyonal. Makita kini kon pilion ang imong ngalan sa taho o komento. Pribado ang imong email.
+Years of farming experience|Taon ng karanasan sa pagsasaka|Mga tuig sa pagpanguma
+e.g. 12|hal. 12|pananglitan 12
+Specialization|Espesyalisasyon|Kahanas
+e.g. Rice farming|hal. Pagtatanim ng palay|pananglitan Pagtanom og humay
+Not specified|Hindi tinukoy|Wala gitakda
+Save profile|I-save ang profile|I-save ang profile
+✓ Saved|✓ Nai-save|✓ Na-save
+Change password|Palitan ang password|Usba ang password
+Account deletion|Pagbura ng account|Pagtangtang sa account
+Review what will be removed before you decide.|Suriin muna kung ano ang mabubura.|Susiha una unsay matangtang.
+Delete account|Burahin ang account|Tangtanga ang account
+Choose a theme|Pumili ng tema|Pagpili og tema
+Light|Maliwanag|Hayag
+Dark|Madilim|Ngitngit
+Before you delete your account|Bago burahin ang account mo|Sa dili pa nimo tangtangon ang account
+You’ll lose access to Umagri with this account. This action is permanent.|Hindi mo na magagamit ang account na ito. Hindi ito maibabalik.|Dili na nimo magamit kini nga account. Dili kini mauli.
+Your reports, uploaded photos and videos, comments, likes and saved Uma chats will be deleted.|Mabubura ang mga ulat, larawan, video, komento, like at na-save na usapan sa Uma.|Matangtang ang imong mga taho, litrato, video, komento, like ug mga na-save nga chat sa Uma.
+Deleting your posts also removes other people’s comments on them.|Kasama sa mabubura ang mga komento ng iba sa mga post mo.|Matangtang pud ang mga komento sa uban sa imong mga post.
+Save anything you want to keep first. Files may be removed even if deletion is interrupted.|I-save muna ang mahahalaga. Maaaring mabura ang mga file kahit maputol ang proseso.|I-save una ang importante. Mahimong matangtang ang mga file bisan maputol ang proseso.
+Type|I-type ang|I-type ang
+to confirm|para kumpirmahin|aron mokumpirma
+Cancel|Kanselahin|Kanselaha
+Delete permanently|Burahin nang permanente|Tangtanga sa hingpit
+← Back to home|← Bumalik sa simula|← Balik sa sinugdan
+Load more solutions|Higit pang solusyon|Dugang pang solusyon
+Back to home|Bumalik sa simula|Balik sa sinugdan
+Good advice grows when we share it.|Mas nakatutulong ang payong ibinabahagi.|Mas dako ang tabang sa tambag kon ipaambit.
+Pick up where you left off and keep learning from farmers across the Philippines.|Magpatuloy sa pagkatuto mula sa mga magsasaka sa buong Pilipinas.|Padayon sa pagkat-on gikan sa mga mag-uuma sa tibuok Pilipinas.
+UMAGRI ACCOUNT|ACCOUNT SA UMAGRI|ACCOUNT SA UMAGRI
+Welcome back|Maligayang pagbabalik|Maayong pagbalik
+Log in to keep up with your reports and community replies.|Mag-log in para makita ang iyong mga ulat at tugon ng komunidad.|Log in aron makita ang imong mga taho ug mga tubag sa komunidad.
+Enter your password|Ilagay ang password|Isulod ang password
+Show password|Ipakita ang password|Ipakita ang password
+Hide password|Itago ang password|Tagoa ang password
+Keep me signed in|Manatiling naka-log in|Magpabiling naka-log in
+Forgot password?|Nakalimutan ang password?|Nakalimot sa password?
+Log in|Mag-log in|Log in
+Log out|Mag-log out|Log out
+New to UMAGRI?|Bago sa UMAGRI?|Bag-o sa UMAGRI?
+Sign up|Magparehistro|Pagparehistro
+From the field|Mula sa bukid|Gikan sa uma
+Stronger farms start together.|Sama-sama sa mas matatag na pagsasaka.|Maghiusa alang sa lig-on nga pagpanguma.
+Share what you learn in the field and find out what’s working for others.|Ibahagi ang natutuhan sa bukid at alamin ang gumana sa iba.|Ipaambit ang nakat-onan sa uma ug tan-awa unsay epektibo sa uban.
+JOIN UMAGRI|SUMALI SA UMAGRI|APIL SA UMAGRI
+Create your account|Gumawa ng account|Paghimo og account
+Join a community that learns from real farming experiences.|Sumali sa komunidad na natututo sa tunay na karanasan sa bukid.|Apil sa komunidad nga nagkat-on sa tinuod nga kasinatian sa uma.
+Create a password|Gumawa ng password|Paghimo og password
+Use at least 8 characters.|Gumamit ng hindi bababa sa 8 karakter.|Gamit og labing menos 8 ka karakter.
+Create account|Gumawa ng account|Paghimo og account
+By creating an account, you agree to our|Sa paggawa ng account, tinatanggap mo ang aming|Sa paghimo og account, miuyon ka sa among
+and|at|ug
+Already have an account?|May account ka na?|Naa na kay account?
+Report a concern|Mag-ulat ng paglabag|Itaho ang paglapas
+Report post|Iulat ang post|Itaho ang post
+Report comment|Iulat ang komento|Itaho ang komento
+What are you reporting?|Ano ang iuulat mo?|Unsa ang imong itaho?
+Account|Account|Account
+Post|Post|Post
+Comment|Komento|Komento
+Comments|Mga komento|Mga komento
+Reason|Dahilan|Rason
+Select a reason|Pumili ng dahilan|Pagpili og rason
+Agricultural misinformation|Maling impormasyon sa pagsasaka|Sayop nga impormasyon sa pagpanguma
+Dangerous advice|Mapanganib na payo|Peligrosong tambag
+Spam|Spam|Spam
+Harassment|Pangha-harass|Pagpanghasol
+Inappropriate content|Hindi angkop na nilalaman|Dili angay nga sulod
+Fraudulent accounts|Mapanlinlang na account|Malinglahong account
+Additional details (optional)|Iba pang detalye (opsyonal)|Dugang detalye (opsyonal)
+Only administrators can review this report.|Mga administrador lang ang makakakita ng ulat na ito.|Mga administrador ra ang makakita niini nga taho.
+Submit report|Isumite ang ulat|Isumite ang taho
+Could not submit this report. Try again later.|Hindi naipadala ang ulat. Subukan muli mamaya.|Wala mapadala ang taho. Sulayi pag-usab unya.
+You already have a pending report for this item.|May naipadala ka nang ulat na naghihintay ng pagsusuri.|Naa na kay taho nga naghulat sa pagsusi.
+Report submitted for review.|Naipadala na ang ulat para sa pagsusuri.|Napadala na ang taho alang sa pagsusi.
+Translate|Isalin|Hubara
+Translate into|Isalin sa|Hubara sa
+Hide translation|Itago ang salin|Tagoa ang hubad
+Machine translation|Awtomatikong salin|Awtomatikong hubad
+Translate this public post with Google Gemini? This uses one Uma request.|Isalin ang pampublikong post gamit ang Google Gemini? Gagamit ito ng isang kahilingan sa Uma.|Hubaron ang publikong post gamit ang Google Gemini? Mogamit kini og usa ka hangyo sa Uma.
+Translation unavailable. Try again later.|Walang salin ngayon. Subukan muli mamaya.|Walay hubad karon. Sulayi pag-usab unya.
+Translating…|Isinasalin…|Gihubad…
+Admin review|Pagsusuri ng admin|Pagsusi sa admin
+Report status|Katayuan ng ulat|Kahimtang sa taho
+Pending|Naghihintay|Naghulat
+Reviewed|Nasuri na|Nasusi na
+Dismissed|Ibinasura|Gibasura
+Mark reviewed|Markahang nasuri|Markahi nga nasusi
+Dismiss|Ibasura|Ibasura
+Refresh|I-refresh|I-refresh
+Open discussion|Buksan ang talakayan|Ablihi ang panaghisgot
+No reports in this queue.|Walang ulat dito.|Walay taho dinhi.
+Could not load reports.|Hindi makuha ang mga ulat.|Wala makuha ang mga taho.
+Could not update the review. Refresh and retry.|Hindi na-update ang pagsusuri. I-refresh at subukang muli.|Wala ma-update ang pagsusi. I-refresh ug sulayi pag-usab.
+Close|Isara|Isira
+Farmer|Magsasaka|Mag-uuma
+Welcome,|Kumusta,|Kumusta,
+Community case|Kaso ng komunidad|Kaso sa komunidad
+Loading reports…|Kinukuha ang mga ulat…|Gikuha ang mga taho…
+Filter by region|Salain ayon sa rehiyon|Sala sumala sa rehiyon
+All categories|Lahat ng kategorya|Tanang kategoriya
+All regions|Lahat ng rehiyon|Tanang rehiyon
+Select region|Pumili ng rehiyon|Pagpili og rehiyon
+Region unspecified|Walang rehiyon|Walay rehiyon
+Crop|Pananim|Tanom
+Livestock|Alagang hayop|Hayop
+Category|Kategorya|Kategoriya
+Clear search|Burahin ang paghahanap|Hawani ang pagpangita
+Load more|Tingnan pa|Tan-awa pa
+Retry|Subukan muli|Sulayi pag-usab
+Try again|Subukan muli|Sulayi pag-usab
+Report saved.|Na-save ang ulat.|Na-save ang taho.
+Latest posts from signed-in farmers|Mga bagong post ng mga magsasaka|Bag-ong mga post sa mga mag-uuma
+Your reports · newest first|Mga ulat mo · pinakabago muna|Imong mga taho · pinakabag-o una
+This report is no longer available.|Wala na ang ulat na ito.|Wala na kini nga taho.
+View community feed|Mga ulat ng komunidad|Mga taho sa komunidad
+You|Ikaw|Ikaw
+Only me|Ako lang|Ako ra
+Report attachment|Kalakip sa ulat|Gilakip sa taho
+Edit post|Baguhin ang post|Usba ang post
+Who can see this report?|Sino ang makakakita ng ulat?|Kinsay makakita niining taho?
+Community · public|Komunidad · pampubliko|Komunidad · publiko
+Problem title|Pamagat ng problema|Titulo sa problema
+Yellow spots on rice leaves|Dilaw na batik sa dahon ng palay|Dalag nga mga lama sa dahon sa humay
+Include the crop or animal in the title so others can find your report.|Isama sa pamagat ang pananim o hayop para madaling mahanap ang ulat.|Iapil sa titulo ang tanom o hayop aron dali makit-an ang taho.
+Category (required)|Kategorya (kailangan)|Kategoriya (gikinahanglan)
+Region (required)|Rehiyon (kailangan)|Rehiyon (gikinahanglan)
+What happened?|Ano ang nangyari?|Unsay nahitabo?
+Describe what you noticed and when it started.|Ilarawan ang napansin mo at kung kailan ito nagsimula.|Ihulagway ang imong namatikdan ug kanus-a kini nagsugod.
+Photo or video (optional, up to 25 MB)|Larawan o video (opsyonal, hanggang 25 MB)|Litrato o video (opsyonal, hangtod 25 MB)
+Anyone visiting Umagri can see your display name, region, report and attachment.|Makikita ng lahat ang iyong pangalan, rehiyon, ulat at kalakip.|Makita sa tanan ang imong ngalan, rehiyon, taho ug gilakip.
+Only you can see this report and its attachment.|Ikaw lang ang makakakita ng ulat at kalakip nito.|Ikaw ra ang makakita niini nga taho ug gilakip.
+Your existing photo or video will be kept.|Mananatili ang iyong larawan o video.|Magpabilin ang imong litrato o video.
+Save changes|I-save ang mga pagbabago|I-save ang mga kausaban
+Enter a title and details, then select a category and region.|Ilagay ang pamagat at detalye, pumili ng kategorya at rehiyon.|Isulod ang titulo ug detalye, pilia ang kategoriya ug rehiyon.
+Make your name, region, report and attachment public? Signed-in users can also see previous comments.|Isapubliko ang pangalan, rehiyon, ulat at kalakip? Makikita rin ng mga naka-log in ang mga dating komento.|Ipahibalo sa tanan ang ngalan, rehiyon, taho ug gilakip? Makita sa naka-log in ang daang mga komento.
+Make this report private? Existing attachment links may still work for up to an hour.|Gawing pribado ang ulat? Maaaring gumana ang mga dating link sa loob ng isang oras.|Himuong pribado ang taho? Mahimong mogana pa ang mga daang link hangtod sa usa ka oras.
+Saving…|Sine-save…|Gi-save…
+Posting…|Ipinapadala…|Gipadala…
+Post report|I-post ang ulat|I-post ang taho
+Just now|Ngayon lang|Karon lang
+Loading…|Kinukuha…|Gikuha…
+Showing comments and replies.|Mga komento at sagot.|Mga komento ug tubag.
+Be the first to comment.|Maunang magkomento.|Pag-una og komento.
+Helpful votes and solutions are temporarily unavailable.|Pansamantalang walang boto at solusyon.|Dili pa makuha ang mga boto ug solusyon.
+Edited|Binago|Giusab
+Reply|Sumagot|Tubag
+Reply to|Sagutin si|Tubaga si
+Post reply|Ipadala ang sagot|Ipadala ang tubag
+Your comment|Komento mo|Imong komento
+Share your experience…|Ibahagi ang karanasan mo…|Ipaambit ang imong kasinatian…
+Post comment|Ipadala ang komento|Ipadala ang komento
+Your reply is too long.|Masyadong mahaba ang sagot.|Taas ra kaayo ang tubag.
+Helpful|Nakatulong|Nakatabang
+Remove solution|Alisin ang solusyon|Tangtanga ang solusyon
+Switch solution|Palitan ang solusyon|Ilisi ang solusyon
+Mark as solution|Piliing solusyon|Pilia isip solusyon
+✓ Accepted solution|✓ Tinanggap na solusyon|✓ Gidawat nga solusyon
+✓ Resolved|✓ Nalutas|✓ Nasulbad
+Comment options for|Mga opsyon sa komento ni|Mga opsyon sa komento ni
+Edit|Baguhin|Usba
+Edit comment|Baguhin ang komento|Usba ang komento
+Delete|Burahin|Tangtanga
+Remove comment|Alisin ang komento|Tangtanga ang komento
+Delete your comment permanently?|Tuluyang burahin ang komento mo?|Tangtangon sa hingpit ang imong komento?
+Remove this comment from your post permanently?|Tuluyang alisin ang komentong ito sa post mo?|Tangtangon sa hingpit kining komentaryo sa imong post?
+Liked|Ni-like|Gi-like
+Like|I-like|I-like
+Retry likes|Subukang muli ang like|Sulayi pag-usab ang like
+Post options|Mga opsyon sa post|Mga opsyon sa post
+Delete post|Burahin ang post|Tangtanga ang post
+Delete post?|Burahin ang post?|Tangtangon ang post?
+Deleting…|Binubura…|Gitangtang…
+Post deleted|Nabura na ang post|Natangtang na ang post
+Log in to interact|Mag-log in para makilahok|Log in aron makaapil
+Log in or sign up to like, comment, ask Uma, or file a report.|Mag-log in o magparehistro para mag-like, magkomento, magtanong kay Uma o mag-ulat.|Log in o pagparehistro aron maka-like, makakomento, makapangutana kang Uma o makataho.
+Latest shared reports|Mga bagong ulat|Bag-ong mga taho
+No matches. Try another symptom or region.|Walang tugma. Subukan ang ibang sintomas o rehiyon.|Walay tugma. Sulayi ang laing sintomas o rehiyon.
+No shared reports yet.|Wala pang ibinahaging ulat.|Wala pay gipaambit nga taho.
+No posts yet.|Wala pang post.|Wala pay post.
+Log in or sign up to get started.|Mag-log in o magparehistro para magsimula.|Log in o pagparehistro aron makasugod.
+Try a crop or symptom|Subukan ang pananim o sintomas|Sulayi ang tanom o sintomas
+For example, humay or yellow leaves.|Halimbawa, palay o dilaw na dahon.|Pananglitan, humay o dalag nga dahon.
+Notifications|Mga abiso|Mga pahibalo
+Dismiss notification|Isara ang abiso|Isira ang pahibalo
+Loading notifications…|Kinukuha ang mga abiso…|Gikuha ang mga pahibalo…
+No notifications yet.|Wala pang abiso.|Wala pay pahibalo.
+Mark all read|Markahang nabasa lahat|Markahi ang tanan nga nabasa
+marked your comment as helpful|ay bumoto na nakatulong ang komento mo|mibotar nga nakatabang ang imong komento
+accepted your comment as the solution|ay tinanggap ang komento mo bilang solusyon|midawat sa imong komento isip solusyon
+liked your post|ay nag-like sa post mo|mi-like sa imong post
+replied to your comment|ay sumagot sa komento mo|mitubag sa imong komento
+commented on your post|ay nagkomento sa post mo|mikomento sa imong post
+Could not mark as read. Please retry.|Hindi namarkahang nabasa. Subukan muli.|Wala mamarkahi nga nabasa. Sulayi pag-usab.
+Could not load notifications. Reopen the bell to retry.|Hindi makuha ang mga abiso. Buksan muli ang kampana.|Wala makuha ang mga pahibalo. Ablihi pag-usab ang kampana.
+Could not mark notifications as read.|Hindi namarkahang nabasa ang mga abiso.|Wala mamarkahi nga nabasa ang mga pahibalo.
+Community reputation|Reputasyon sa komunidad|Dungog sa komunidad
+Helpful votes|Mga botong nakatulong|Mga botong nakatabang
+Accepted solutions|Mga tinanggap na solusyon|Mga gidawat nga solusyon
+Helpful Farmer|Matulunging Magsasaka|Matinabangong Mag-uuma
+Trusted Contributor|Pinagkakatiwalaang Kalahok|Kasaligang Magtatampo
+Community Champion|Kampeon ng Komunidad|Kampeon sa Komunidad
+Bronze|Tanso|Bronse
+Silver|Pilak|Pilak
+Gold|Ginto|Bulawan
+How badges are earned|Paano makakuha ng badge|Unsaon pagkuha og badge
+Only votes and solutions from other people on shared reports count. Badges reflect community feedback and do not certify expertise.|Boto at solusyon lang mula sa iba sa pampublikong ulat ang binibilang. Ang badge ay batay sa puna ng komunidad at hindi katibayan ng pagiging eksperto.|Mga boto ug solusyon ra sa uban sa publikong taho ang maihap. Ang badge gikan sa tubag sa komunidad ug dili pamatuod sa pagkaeksperto.
+First year farming|Unang taon ng pagsasaka|Unang tuig sa pagpanguma
+View farmer profile for|Tingnan ang profile ni|Tan-awa ang profile ni
+Fully resolved|Ganap na nalutas|Hingpit nga nasulbad
+Improved|Bumuti|Miarang-arang
+No improvement|Walang pagbabago|Walay kausaban
+Condition worsened|Lumala ang kondisyon|Misamot ang kahimtang
+Condition improved|Bumuti ang kondisyon|Miarang-arang ang kahimtang
+Same-day follow-up|Ulat sa parehong araw|Taho sa maong adlaw
+Before|Bago|Sa wala pa
+After|Pagkatapos|Human
+Retry loading follow-up|Kunin muli ang kasunod na ulat|Kuhaa pag-usab ang sunod nga taho
+Edit follow-up|Baguhin ang kasunod na ulat|Usba ang sunod nga taho
+Add follow-up|Magdagdag ng kasunod na ulat|Dugangi og sunod nga taho
+Using the existing before photo.|Gagamitin ang naunang larawan.|Gamiton ang unang litrato.
+Before photo|Larawan bago subukan|Litrato sa wala pa sulayi
+After photo|Larawan pagkatapos|Litrato pagkahuman
+Replace after photo|Palitan ang huling larawan|Ilisi ang ulahing litrato
+What changed after trying this solution?|Ano ang nagbago matapos subukan ang solusyon?|Unsay nausab human masulayi ang solusyon?
+Choose an outcome|Pumili ng resulta|Pilia ang resulta
+What did you notice? (optional)|Ano ang napansin mo? (opsyonal)|Unsay imong namatikdan? (opsyonal)
+Describe what you tried and how the condition changed.|Ilarawan ang sinubukan mo at ang nagbago sa kondisyon.|Ihulagway ang gisulayan nimo ug ang kausaban sa kahimtang.
+Signed-in farmers can see this update while your report is public. Photos are optional.|Makikita ito ng mga naka-log in habang pampubliko ang ulat mo. Opsyonal ang mga larawan.|Makita kini sa mga naka-log in samtang publiko ang imong taho. Opsyonal ang mga litrato.
+Save follow-up|I-save ang kasunod na ulat|I-save ang sunod nga taho
+Pests|Mga peste|Mga peste
+Feeding concerns|Problema sa pagpapakain|Problema sa pagpakaon
+Water stress|Problema sa tubig|Problema sa tubig
+Leaf damage|Pinsala sa dahon|Kadaot sa dahon
+Heat stress|Sobrang init|Sobrang kainit
+Plant disease|Sakit ng halaman|Sakit sa tanom
+Animal health|Kalusugan ng hayop|Panglawas sa hayop
+Livestock report|Ulat sa alagang hayop|Taho sa hayop
+Crop report|Ulat sa pananim|Taho sa tanom
+Field report|Ulat sa bukid|Taho sa uma
+Farm report|Ulat sa bukid|Taho sa uma
+Discussing|Tinatalakay|Gihisgotan
+Open|Bukas|Abli
+Recent reports unavailable.|Hindi makuha ang mga bagong ulat.|Dili makuha ang bag-ong mga taho.
+Could not load shared reports.|Hindi makuha ang mga ulat.|Wala makuha ang mga taho.
+Reports unavailable.|Walang makuhang ulat.|Walay makuhang taho.
+Unspecified|Hindi tinukoy|Wala gitakda
+No shared reports yet. Use Report a Problem to share the first case.|Wala pang ulat. Piliin ang Mag-ulat ng problema para mauna.|Wala pay taho. Pilia ang Itaho ang problema aron mauna.
+Other|Iba pa|Uban pa
+By title keyword|Ayon sa salita sa pamagat|Sumala sa pulong sa titulo
+By region|Ayon sa rehiyon|Sumala sa rehiyon
+Log in to read the accepted solution.|Mag-log in para mabasa ang tinanggap na solusyon.|Log in aron mabasa ang gidawat nga solusyon.
+Solutions are unavailable right now.|Hindi makuha ang mga solusyon ngayon.|Dili makuha ang mga solusyon karon.
+No accepted solutions yet. Report owners can mark a helpful comment as the solution.|Wala pang tinanggap na solusyon. Maaaring pumili ang nag-ulat ng komentong nakatulong.|Wala pay gidawat nga solusyon. Makapili ang nagtaho og komento nga nakatabang.
+Follow-ups are temporarily unavailable.|Hindi pa makuha ang mga kasunod na ulat.|Dili pa makuha ang sunod nga mga taho.
+No issue has increased compared with the previous seven days.|Walang dumaming problema kumpara sa nakaraang pitong araw.|Walay problema nga midaghan kon itandi sa miaging pito ka adlaw.
+Not enough recent reports to identify a trend yet.|Kulang pa ang mga bagong ulat para makita ang pagbabago.|Kulang pa ang mga bag-ong taho aron makita ang kausaban.
+Reports from the last seven days, grouped by title keywords.|Mga ulat sa huling pitong araw, ayon sa salita sa pamagat.|Mga taho sa milabayng pito ka adlaw, sumala sa pulong sa titulo.
+Open attachment|Buksan ang kalakip|Ablihi ang gilakip
+Attachment unavailable.|Hindi makuha ang kalakip.|Dili makuha ang gilakip.
+Ask Uma|Tanungin si Uma|Pangutana kang Uma
+Close Uma|Isara si Uma|Isira si Uma
+Chat controls|Mga kontrol sa usapan|Mga kontrol sa chat
+New chat|Bagong usapan|Bag-ong chat
+Saved chats|Mga na-save|Mga na-save
+Save chat|I-save|I-save
+Conversation|Usapan|Panag-istorya
+Saved conversations|Mga na-save na usapan|Na-save nga mga chat
+Message Uma|Mensahe kay Uma|Mensahe kang Uma
+Ask about your farm…|Magtanong tungkol sa bukid…|Pangutana bahin sa imong uma…
+Send message|Ipadala ang mensahe|Ipadala ang mensahe
+Closing clears unsaved messages. Google processes chats and matching shared cases and may use them to improve Gemini. Avoid private details. Check important advice.|Mawawala ang di na-save kapag isinara. Pinoproseso ng Google ang usapan at mga kaugnay na ibinahaging kaso at maaaring gamitin para pagbutihin ang Gemini. Iwasan ang pribadong detalye. Suriin ang mahahalagang payo.|Mawala ang wala ma-save kon sirad-an. Giproseso sa Google ang chat ug may kalabotang gipaambit nga mga kaso ug mahimong gamiton aron pauswagon ang Gemini. Likayi ang pribadong detalye. Susiha ang importanteng tambag.
+Back to chat|Balik sa usapan|Balik sa chat
+Saved|Na-save|Na-save
+Hi, I’m Uma! What’s happening on your farm?|Kumusta, ako si Uma! Ano ang nangyayari sa bukid mo?|Kumusta, ako si Uma! Unsay nahitabo sa imong uma?
+Log in to chat with Uma|Mag-log in para makausap si Uma|Log in aron makig-chat kang Uma
+Why are my rice leaves turning yellow?|Bakit naninilaw ang dahon ng palay ko?|Nganong nanilaw ang dahon sa akong humay?
+How can I keep goats cool in hot weather?|Paano mapapalamig ang mga kambing sa mainit na panahon?|Unsaon pagpabugnaw sa mga kanding kon init ang panahon?
+When should I water tomatoes?|Kailan dapat diligan ang kamatis?|Kanus-a angay bisbisan ang kamatis?
+Discard unsaved messages and your draft?|Burahin ang di na-save na mensahe at draft?|Tangtangon ang wala ma-save nga mensahe ug draft?
+Chat is full. Save it and start a new chat.|Puno na ang usapan. I-save at magsimula ng bago.|Puno na ang chat. I-save ug sugdi ang bag-o.
+Uma is thinking…|Nag-iisip si Uma…|Naghunahuna si Uma…
+Uma could not connect. Please try again.|Hindi makakonekta si Uma. Subukan muli.|Dili makakonekta si Uma. Sulayi pag-usab.
+Saved privately. Save again to keep new replies.|Pribadong na-save. I-save muli para isama ang mga bagong tugon.|Pribado nga na-save. I-save pag-usab para maapil ang bag-ong mga tubag.
+Opening…|Binubuksan…|Giablihan…
+Permanently delete this saved chat?|Tuluyang burahin ang usapan?|Tangtangon sa hingpit ang na-save nga chat?
+Start a new conversation with Uma.|Magsimula ng bagong usapan kay Uma.|Sugdi ang bag-ong chat kang Uma.
+No saved chats yet.|Wala pang na-save na usapan.|Wala pay na-save nga chat.
+Suggested solution|Iminungkahing solusyon|Gisugyot nga solusyon
+Text to send to Uma|Ipapadala kay Uma|Ipadala kang Uma
+Get suggestion|Humingi ng mungkahi|Pangayo og sugyot
+Uma is reviewing the problem…|Sinusuri ni Uma ang problema…|Gisusi ni Uma ang problema…
+Ask again|Magtanong muli|Pangutana pag-usab
+Farming community|Komunidad ng magsasaka|Komunidad sa mag-uuma
+Timeline|Mga ulat|Mga taho
+Back to log in|Bumalik sa pag-log in|Balik sa pag-log in
+Link unavailable|Hindi magamit ang link|Dili magamit ang link
+This link is invalid or expired. Request a new email below.|Hindi tama o paso na ang link. Humiling ng bagong email sa ibaba.|Sayop o napaso ang link. Pangayo og bag-ong email sa ubos.
+Enter your account email to receive a one-time code.|Ilagay ang email mo para makatanggap ng minsanang code.|Isulod ang imong email aron makadawat og kodigo nga kausa ra gamiton.
+Enter your account email to reset your password here.|Ilagay ang email mo para mapalitan ang password dito.|Isulod ang imong email aron mausab ang password dinhi.
+Send code|Ipadala ang code|Ipadala ang kodigo
+Send reset email|Magpadala ng email|Pagpadala og email
+One-time code|Minsanang code|Kodigo nga kausa ra gamiton
+Reset link|Link sa pagpapalit|Link sa pag-usab
+Enter the digits from your newest email.|Ilagay ang mga numero mula sa pinakabagong email.|Isulod ang mga numero gikan sa labing bag-ong email.
+Enter the code from your email|Ilagay ang code sa email|Isulod ang kodigo sa email
+Paste the unopened link|Idikit ang di pa nabuksang link|Ipapilit ang wala pa maablihi nga link
+Resend code|Ipadala muli ang code|Ipadala pag-usab ang kodigo
+Resend email|Ipadala muli ang email|Ipadala pag-usab ang email
+Enter your code|Ilagay ang code|Isulod ang kodigo
+Check your email|Tingnan ang email mo|Susiha ang imong email
+In the newest email, right-click or press and hold “Reset password”. Choose “Copy link address” and paste it below without opening it.|Sa pinakabagong email, i-right click o pindutin nang matagal ang “Reset password”. Piliin ang “Copy link address” at idikit sa ibaba nang hindi binubuksan.|Sa labing bag-ong email, i-right click o pindota og dugay ang “Reset password”. Pilia ang “Copy link address” ug ipapilit sa ubos nga dili ablihan.
+Verify code|Kumpirmahin ang code|Kumpirmaha ang kodigo
+Verify and continue|Kumpirmahin at magpatuloy|Kumpirmaha ug padayon
+Change email|Palitan ang email|Usba ang email
+Connection needed|Kailangan ng koneksyon|Kinahanglan og koneksyon
+Enter the newest code sent to|Ilagay ang bagong code na ipinadala sa|Isulod ang bag-ong kodigo nga gipadala sa
+Copy the link from the newest email.|Kopyahin ang link sa bagong email.|Kopyaha ang link sa bag-ong email.
+Could not send email|Hindi naipadala ang email|Wala mapadala ang email
+Please try again.|Subukang muli.|Sulayi pag-usab.
+Invalid reset link|Hindi wastong link|Dili hustong link
+Copy the Reset password link directly from the newest Umagri email.|Kopyahin ang link na Reset password mula sa pinakabagong email ng Umagri.|Kopyaha ang Reset password nga link sa labing bag-ong email sa Umagri.
+Verification failed|Hindi nakumpirma|Wala makumpirma
+This code is invalid or expired. Check the newest email or resend the code.|Mali o paso na ang code. Tingnan ang bagong email o ipadala muli ang code.|Sayop o napaso ang kodigo. Susiha ang bag-ong email o ipadala pag-usab ang kodigo.
+Request a new email and copy the link without opening it.|Humiling ng bagong email at kopyahin ang link nang hindi binubuksan.|Pangayo og bag-ong email ug kopyaha ang link nga dili ablihan.
+Email mismatch|Hindi tugma ang email|Dili pareho ang email
+Start again with the email address for this account.|Magsimula muli gamit ang email ng account na ito.|Sugdi pag-usab gamit ang email sa account.
+Could not verify request|Hindi nakumpirma ang kahilingan|Wala makumpirma ang hangyo
+Check your connection and try again.|Suriin ang koneksyon at subukan muli.|Susiha ang koneksyon ug sulayi pag-usab.
+Reset password|Palitan ang password|Usba ang password
+Choose a new password with at least 8 characters.|Gumawa ng bagong password na may 8 karakter o higit pa.|Paghimo og bag-ong password nga labing menos 8 ka karakter.
+Save password|I-save ang password|I-save ang password
+Enter your current password|Ilagay ang kasalukuyang password|Isulod ang kasamtangang password
+Current password|Kasalukuyang password|Kasamtangang password
+New password|Bagong password|Bag-ong password
+Confirm new password|Kumpirmahin ang bagong password|Kumpirmaha ang bag-ong password
+Name required|Kailangan ang pangalan|Kinahanglan ang ngalan
+Enter your first and last name.|Ilagay ang pangalan at apelyido.|Isulod ang ngalan ug apelyido.
+Name too long|Masyadong mahaba ang pangalan|Taas ra kaayo ang ngalan
+Use up to 100 characters including the space between names.|Hanggang 100 karakter kasama ang espasyo sa pagitan ng mga pangalan.|Hangtod 100 ka karakter apil ang espasyo sa mga ngalan.
+Passwords don’t match|Hindi tugma ang mga password|Dili pareho ang mga password
+Enter the same password in both fields.|Ilagay ang parehong password sa dalawang kahon.|Isulod ang parehas nga password sa duha ka kahon.
+Password updated|Napalitan na ang password|Nausab na ang password
+Your new password is saved. You’re signed in to Umagri.|Na-save ang bagong password. Naka-log in ka na.|Na-save ang bag-ong password. Naka-log in na ka.
+Open the confirmation link in your email, then log in to Umagri.|Buksan ang link ng kumpirmasyon sa email at mag-log in sa Umagri.|Ablihi ang link sa kumpirmasyon sa email ug log in sa Umagri.
+Account request failed|Hindi nagtagumpay ang kahilingan|Wala molampos ang hangyo
+Invalid login credentials|Maling email o password|Sayop nga email o password
+Email not confirmed|Hindi pa nakumpirma ang email|Wala pa makumpirma ang email
+User already registered|May account na ang gumagamit|Naa nay account ang tiggamit
+This document is unavailable in the preview.|Hindi available ang dokumento sa preview.|Wala kini nga dokumento sa preview.
+Farmer details and reputation are currently unavailable.|Hindi makuha ang detalye at reputasyon ng magsasaka.|Dili makuha ang detalye ug dungog sa mag-uuma.
+Could not load your profile.|Hindi makuha ang profile mo.|Wala makuha ang imong profile.
+Enter your first and last name to update your profile.|Ilagay ang pangalan at apelyido para ma-update ang profile.|Isulod ang ngalan ug apelyido aron ma-update ang profile.
+Enter both names.|Ilagay ang pangalan at apelyido.|Isulod ang ngalan ug apelyido.
+Could not save your profile. Check the settings database update.|Hindi na-save ang profile. Suriin ang update sa database.|Wala ma-save ang profile. Susiha ang update sa database.
+Profile saved. Account display name could not refresh yet.|Na-save ang profile. Hindi pa mabago ang nakikitang pangalan.|Na-save ang profile. Wala pa mausab ang gipakitang ngalan.
+Deleting account…|Binubura ang account…|Gitangtang ang account…
+Deletion could not be confirmed. Check your account before trying again.|Hindi makumpirma ang pagbura. Tingnan ang account bago ulitin.|Wala makumpirma ang pagtangtang. Susiha ang account sa dili pa mosulay pag-usab.
+Like|I-like|I-like
+response|tugon|tubag
+report|ulat|taho
+shared report|ibinahaging ulat|gipaambit nga taho
+helpful vote|botong nakatulong|botong nakatabang
+accepted solution|tinanggap na solusyon|gidawat nga solusyon
+Most reports from|Pinakamaraming ulat mula sa|Labing daghang taho gikan sa
+Closest matches for|Pinakamalapit na tugma sa|Pinakaduol nga tugma sa
+Matches for|Mga tugma sa|Mga tugma sa
+Could not save report.|Hindi na-save ang ulat.|Wala ma-save ang taho.
+Could not post your reply. Please retry.|Hindi naipadala ang sagot. Subukan muli.|Wala mapadala ang tubag. Sulayi pag-usab.
+Could not save your choice. Please try again.|Hindi na-save ang pinili mo. Subukan muli.|Wala ma-save ang imong gipili. Sulayi pag-usab.
+Could not save the comment. Please retry.|Hindi na-save ang komento. Subukan muli.|Wala ma-save ang komento. Sulayi pag-usab.
+Could not remove the comment. Please retry.|Hindi naalis ang komento. Subukan muli.|Wala matangtang ang komento. Sulayi pag-usab.
+Could not post your comment. Please retry.|Hindi naipadala ang komento. Subukan muli.|Wala mapadala ang komento. Sulayi pag-usab.
+Could not delete post|Hindi nabura ang post|Wala matangtang ang post
+Check your connection and permissions, then try again.|Suriin ang koneksyon at pahintulot bago ulitin.|Susiha ang koneksyon ug pagtugot ug sulayi pag-usab.
+Unable to load shared reports. Please try again.|Hindi makuha ang mga ulat. Subukan muli.|Wala makuha ang mga taho. Sulayi pag-usab.
+Unable to load posts. Check your connection and try again.|Hindi makuha ang mga post. Suriin ang koneksyon at subukan muli.|Dili makuha ang mga post. Susiha ang koneksyon ug sulayi pag-usab.
+Umagri is not connected.|Walang koneksyon ang Umagri.|Walay koneksyon ang Umagri.
+Unable to edit this post. Check your connection and editing permissions.|Hindi mabago ang post. Suriin ang koneksyon at pahintulot.|Dili mausab ang post. Susiha ang koneksyon ug pagtugot.
+Uma has reached its request limit. Please try again later.|Naabot na ang limitasyon ni Uma. Subukan muli mamaya.|Naabot na ang utlanan sa Uma. Sulayi pag-usab unya.
+Uma is unavailable. Please try again.|Hindi makuha si Uma. Subukan muli.|Dili magamit si Uma. Sulayi pag-usab.
+Unable to reach Uma. Check your connection and try again.|Hindi makakonekta kay Uma. Suriin ang koneksyon at ulitin.|Dili makakonekta kang Uma. Susiha ang koneksyon ug sulayi pag-usab.
+Choose JPEG, PNG or WebP photos up to 25 MB each.|Pumili ng JPEG, PNG o WebP na hanggang 25 MB bawat isa.|Pagpili og JPEG, PNG o WebP nga hangtod sa 25 MB matag usa.
+Choose a JPEG, PNG, WebP, MP4, WebM or MOV file up to 25 MB.|Pumili ng JPEG, PNG, WebP, MP4, WebM o MOV na hanggang 25 MB.|Pagpili og JPEG, PNG, WebP, MP4, WebM o MOV nga hangtod sa 25 MB.
+Upload failed. Check the file, connection and storage setup.|Hindi na-upload. Suriin ang file, koneksyon at imbakan.|Wala ma-upload. Susiha ang file, koneksyon ug tipiganan.
+Sign out failed|Hindi makapag-log out|Dili maka-log out
+Welcome email unavailable|Hindi maipadala ang pambungad na email|Dili mapadala ang email sa pag-abiabi
+Report filters need a database update. Run report-categories.sql in Supabase.|Para magamit ang mga filter, patakbuhin ang report-categories.sql sa Supabase.|Aron magamit ang mga filter, padagana ang report-categories.sql sa Supabase.
+Unable to load comments. Check that the comment management database update has been applied.|Hindi makuha ang mga komento. Suriin ang update sa database ng komento.|Dili makuha ang mga komento. Susiha ang update sa database sa komento.
+The attachment could not be removed from storage. Contact the site administrator.|Hindi nabura ang kalakip. Makipag-ugnayan sa admin.|Wala matangtang ang gilakip. Kontaka ang admin.
+Connect to Umagri to see solutions.|Kumonekta sa Umagri para makita ang mga solusyon.|Konektar sa Umagri aron makita ang mga solusyon.
+Storage unavailable.|Hindi magamit ang imbakan.|Dili magamit ang tipiganan.
+Notifications are not set up yet. The site administrator needs to run notifications.sql in Supabase.|Hindi pa handa ang mga abiso. Kailangang patakbuhin ng admin ang notifications.sql sa Supabase.|Wala pa maandam ang mga pahibalo. Kinahanglang ipadagan sa admin ang notifications.sql sa Supabase.
+Could not load follow-ups.|Hindi makuha ang mga kasunod na ulat.|Wala makuha ang mga sunod nga taho.
+Could not confirm the update. Check that the solution is still accepted and retry.|Hindi nakumpirma ang pagbabago. Tiyaking tanggap pa rin ang solusyon at ulitin.|Wala makumpirma ang kausaban. Susiha kon gidawat pa ang solusyon ug sulayi pag-usab.
+Could not save the follow-up.|Hindi na-save ang kasunod na ulat.|Wala ma-save ang sunod nga taho.
+Sign in to submit a report.|Mag-log in para makapag-ulat.|Log in aron makataho.
+Report categories need a database update. Run report-categories.sql in Supabase.|Para sa mga kategorya, patakbuhin ang report-categories.sql sa Supabase.|Alang sa mga kategoriya, padagana ang report-categories.sql sa Supabase.
+Could not save the report. Check your timeline and the Supabase setup before retrying.|Hindi na-save ang ulat. Suriin ang mga ulat mo at ang Supabase bago ulitin.|Wala ma-save ang taho. Susiha ang imong mga taho ug Supabase sa dili pa mosulay pag-usab.
+Uma is awaiting server setup.|Hindi pa handa ang server ni Uma.|Wala pa maandam ang server sa Uma.
+Could not access saved chats. Check your connection and database setup.|Hindi makuha ang mga usapan. Suriin ang koneksyon at database.|Wala makuha ang mga chat. Susiha ang koneksyon ug database.
+Daily limit reached. Try again tomorrow.|Naabot ang limitasyon ngayon. Subukan bukas.|Naabot na ang utlanan karon. Sulayi ugma.
+Gemini is at its limit. Please try again later.|Naabot ang limitasyon ng Gemini. Subukan muli mamaya.|Naabot na ang utlanan sa Gemini. Sulayi pag-usab unya.
+Gemini is unavailable. Please try again later.|Hindi magamit ang Gemini. Subukan muli mamaya.|Dili magamit ang Gemini. Sulayi pag-usab unya.
+Please rephrase your farming question.|Pakiulit sa ibang paraan ang tanong sa pagsasaka.|Palihog usba ang pagsulti sa imong pangutana bahin sa pagpanguma.
+Please log in again.|Mag-log in muli.|Log in pag-usab.
+Problems by title keyword|Mga problema ayon sa salita sa pamagat|Mga problema sumala sa pulong sa titulo
+Photo / hero|Magsasaka sa bukid|Mag-uuma sa uma
+Email address|Adres ng email|Adres sa email
+Your reports|Mga ulat mo|Imong mga taho
+newest first|pinakabago muna|pinakabag-o una
+Filter|Salain|Salain
+Farmer-reported outcomes · Not professionally verified|Resulta ayon sa magsasaka · Hindi beripikado ng propesyonal|Resulta sumala sa mag-uuma · Wala masusi sa propesyonal
+Case search unavailable · General AI guidance|Hindi mahanap ang mga kaso · Pangkalahatang gabay ng AI|Dili makapangita og mga kaso · Kinatibuk-ang giya sa AI
+General AI guidance · No community case cited|Pangkalahatang gabay ng AI · Walang binanggit na kaso|Kinatibuk-ang giya sa AI · Walay gihisgotang kaso
+
+Related reports · Not cited by Uma|Mga kaugnay na ulat · Hindi ginamit na sanggunian ni Uma|May kalabotang mga taho · Wala gigamit ni Uma isip reperensiya
+Farmer-reported outcome|Resultang iniulat ng magsasaka|Resulta nga gitaho sa mag-uuma
+Accepted answer · No outcome reported|Tinanggap na sagot · Wala pang iniulat na resulta|Gidawat nga tubag · Wala pay gitahong resulta

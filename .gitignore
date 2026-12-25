@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+figma-update/
+.netlify/
+supabase/.temp/
+supabase/.branches/
+*.pem
+*.key
+*.log
+previews/
+.vscode/
+Thumbs.db
+.DS_Store
