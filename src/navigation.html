@@ -10,8 +10,8 @@
       </a>
       <div data-part="desktop-links" class="flex gap-[25px] items-center leading-[20px] overflow-clip relative shrink-0 text-[14px] whitespace-nowrap max-lg:hidden">
         <a href="index.html#home" class="font-medium relative shrink-0 text-[#25563d]">Home</a>
-        <a href="timeline.html?view=mine" class="font-medium relative shrink-0 text-[#52655b]">My timeline</a>
-        <a href="#community" class="font-medium relative shrink-0 text-[#52655b]">Community</a>
+        <a data-part="timeline-link" href="timeline.html?view=mine" class="font-medium relative shrink-0 text-[#52655b]">My timeline</a>
+        <a data-part="community-link" href="#community" class="font-medium relative shrink-0 text-[#52655b]">Community</a>
         <a href="index.html#insights" class="font-medium relative shrink-0 text-[#52655b]">Insights</a>
         <a href="index.html#about" class="font-medium relative shrink-0 text-[#52655b]">About</a>
       </div>
@@ -34,7 +34,7 @@
           <button id="settings-link">Settings</button>
           <button id="log-out">Log out</button>
         </div>
-        <a href="login.html" class="block cursor-pointer font-semibold leading-[0] relative shrink-0 text-[#17382b] text-[14px] whitespace-nowrap max-lg:hidden">
+        <a data-part="login-link" href="login.html" class="block cursor-pointer font-semibold leading-[0] relative shrink-0 text-[#17382b] text-[14px] whitespace-nowrap max-lg:hidden">
           <span class="leading-[20px]">Login</span>
         </a>
         <a data-part="get-started" href="signup.html" class="bg-[#25563d] lg:cursor-pointer flex items-center overflow-clip lg:px-[17px] lg:py-[13px] relative rounded-[9px] shrink-0 max-lg:px-[11px] max-lg:py-[12px]">

@@ -381,7 +381,7 @@ if (document.body.classList.contains('index')) {
     const panel = required('#profile-panel')
     part('get-started').hidden = true
     part('open-menu').hidden = true
-    required('a[href="login.html"]').hidden = true
+    part('login-link').hidden = true
     required('.avatar',button).textContent = Array.from(firstName)[0].toUpperCase()
     const welcome = document.createElement('span')
     welcome.textContent = 'Welcome, '
@@ -424,8 +424,7 @@ if (document.body.classList.contains('index')) {
   const isTimeline=document.body.classList.contains('timeline-page')
   if(isTimeline){
     const mine=new URLSearchParams(location.search).get('view')==='mine'
-    const currentLink=mine?'timeline.html?view=mine':'#community'
-    required('[data-part="desktop-links"] a[href="'+currentLink+'"]').setAttribute('aria-current','page')
+    part(mine?'timeline-link':'community-link').setAttribute('aria-current','page')
     if(!profile && !mine) void publicTimeline()
     else if(!profile) location.replace('login.html')
     else void renderTimeline(!mine)
