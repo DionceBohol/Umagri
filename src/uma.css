@@ -1,5 +1,6 @@
 #ask-uma {
-  position:fixed;bottom:calc(22px + env(safe-area-inset-bottom));right:clamp(16px,3vw,44px);
+  /* Leave room for the Powered by Netlify badge. */
+  position:fixed;bottom:calc(96px + env(safe-area-inset-bottom));right:clamp(16px,3vw,44px);
   display:flex;align-items:center;gap:9px;padding:13px 19px;border-radius:32px;
   color:white;background:#25563d;box-shadow:0 5px 20px #102b2033;
   font-size:15px;font-weight:600;border:1px solid #ffffff80;z-index:10
